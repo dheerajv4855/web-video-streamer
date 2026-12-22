@@ -1,0 +1,44 @@
+! Title: Web Video Caster bundled EasyList subset
+! Bootstrap ad blocking rules. The filter list manager replaces this with the
+! full list from https://easylist.to/easylist/easylist.txt on update.
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||googletagservices.com^
+||adservice.google.com^
+||ads.google.com^
+||ads.yahoo.com^
+||advertising.com^
+||adnxs.com^
+||rubiconproject.com^
+||pubmatic.com^
+||criteo.com^
+||criteo.net^
+||taboola.com^
+||outbrain.com^
+||amazon-adsystem.com^
+||moatads.com^
+||scorecardresearch.com^
+||openx.net^
+||quantserve.com^
+||yieldmanager.com^
+||zedo.com^
+||adform.net^
+||casalemedia.com^
+||contextweb.com^
+||indexww.com^
+||media.net^
+||smartadserver.com^
+||spotxchange.com^
+||teads.tv^
+||tremorhub.com^
+||2mdn.net^
+||serving-sys.com^
+||googlesyndication.com/pagead/js/adsbygoogle.js$script
+||doubleclick.net/pagead/$script
+##.ad-banner
+##.ad-container
+##.ad-slot
+##.adsbox
+##.advertisement
+##.sponsored-content

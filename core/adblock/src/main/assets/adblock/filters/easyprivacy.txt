@@ -1,0 +1,32 @@
+! Title: Web Video Caster bundled EasyPrivacy subset
+! Bootstrap privacy rules. The filter list manager replaces this with the
+! full list from https://easylist.to/easylist/easyprivacy.txt on update.
+||google-analytics.com^
+||googletagmanager.com^
+||google-analytics.com/analytics.js$script
+||facebook.net/en_US/fbevents.js
+||connect.facebook.net^$third-party
+||pixel.facebook.com^
+||hotjar.com^
+||static.hotjar.com^
+||mixpanel.com^
+||cdn.mxpnl.com^
+||segment.io^
+||segment.com^
+||cdn.segment.com^
+||amplitude.com^
+||fullstory.com^
+||mouseflow.com^
+||crazyegg.com^
+||newrelic.com^
+||branch.io^
+||adjust.com^
+||appsflyer.com^
+||kochava.com^
+||chartbeat.com^
+||quantserve.com^
+||scorecardresearch.com^
+||tr.snapchat.com^
+||analytics.tiktok.com^
+||bat.bing.com^
+||clarity.ms^

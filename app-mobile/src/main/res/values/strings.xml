@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Web Video Caster</string>
+    <string name="placeholder_subtitle">Browser, media sniffer, and caster setup in progress</string>
+    <string name="open_shields">Shields</string>
+    <string name="shields_title">Shields</string>
+    <string name="back">Back</string>
+    <string name="site_label">Site</string>
+    <string name="protection_section">Protection</string>
+    <string name="shields_enabled">Shields enabled</string>
+    <string name="shields_enabled_subtitle">Turn off to allowlist this site</string>
+    <string name="block_ads_trackers">Block ads &amp; trackers</string>
+    <string name="hide_cosmetic_elements">Hide cosmetic elements</string>
+    <string name="block_popups_scriptlets">Block popups &amp; scriptlets</string>
+    <string name="stats_section">Blocked statistics</string>
+    <string name="stat_ads_trackers_total">Ads &amp; trackers blocked (all sites): %1$d</string>
+    <string name="stat_ads_trackers_site">Blocked on this site: %1$d</string>
+    <string name="stat_cosmetic_hidden">Cosmetic elements hidden: %1$d</string>
+    <string name="reset_stats">Reset statistics</string>
+    <string name="filter_lists_section">Filter lists</string>
+    <string name="filter_lists_loading">Loading filter lists…</string>
+    <string name="filter_lists_update">Update filter lists</string>
+    <string name="filter_lists_updating">Updating filter lists…</string>
+    <string name="engine_unavailable">Ad blocking engine is unavailable on this device</string>
+    <string name="engine_loaded">Ad blocking engine loaded</string>
+    <string name="engine_loading">Loading ad blocking engine…</string>
+    <string name="filter_list_status_bundled">bundled</string>
+    <string name="filter_list_status_cached">cached</string>
+    <string name="filter_list_status_missing">missing</string>
+    <plurals name="filter_list_status">
+        <item quantity="one">%1$s • %2$d rule</item>
+        <item quantity="other">%1$s • %2$d rules</item>
+    </plurals>
+</resources>

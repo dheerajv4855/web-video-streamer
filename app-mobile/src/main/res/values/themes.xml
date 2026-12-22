@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.WebVideoCaster" parent="android:style/Theme.Material.Light.NoActionBar" />
+</resources>

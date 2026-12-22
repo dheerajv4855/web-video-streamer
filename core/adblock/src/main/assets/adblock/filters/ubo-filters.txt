@@ -1,0 +1,22 @@
+! Title: Web Video Caster bundled uBlock Origin filter subset
+! Bootstrap uBO-style network and cosmetic rules. The filter list manager
+! replaces this with the full list from uAssets on update.
+||googlesyndication.com^$script,third-party
+||doubleclick.net^$third-party
+||amazon-adsystem.com^$third-party
+||outbrain.com^$third-party
+||taboola.com^$third-party
+||adnxs.com^$third-party
+||criteo.com^$third-party
+||criteo.net^$third-party
+||pubmatic.com^$third-party
+||rubiconproject.com^$third-party
+##.ad-banner
+##.ad-wrapper
+##.ads-container
+##.advert
+##.sponsored
+##[id^="google_ads_iframe"]
+##[id^="div-gpt-ad"]
+##[data-ad-slot]
+##.adsbygoogle
