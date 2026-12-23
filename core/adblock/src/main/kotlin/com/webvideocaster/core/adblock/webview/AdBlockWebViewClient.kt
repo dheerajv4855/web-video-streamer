@@ -19,7 +19,7 @@ import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import java.io.ByteArrayInputStream
 
-class AdBlockWebViewClient(
+open class AdBlockWebViewClient(
     private val controller: AdBlockController,
 ) : WebViewClient() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)

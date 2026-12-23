@@ -23,8 +23,8 @@ A future Chromecast path uses the same phone-side session/proxy logic with the C
 | `:core:adblock` | Android library | `adblock-rust` wrapper, filter list manager/updates, request blocking decisions, cosmetic filtering and scriptlet injection, navigation guards, blocker stats. | Own WebView lifecycle or browser UI. |
 | `:core:sniff` | Android library | `shouldInterceptRequest` media classification, JS probe/hook payloads, detected stream extraction, captured headers/cookies/UA, subtitle extraction. | Decide playback target or render UI. |
 | `:core:playlist` | Kotlin/JVM | M3U8 master/media parsing, variants/renditions, `EXT-X-KEY` detection, DASH manifest parsing, media stream models. | Perform network I/O or depend on Android. |
-| `:core:proxy` | Android library | Local authenticated HTTP proxy, request replay with captured headers, manifest/segment URL rewriting, CORS bypass, direct-vs-proxy feasibility helpers. | Know about UI or Cast protocols. |
-| `:core:cast` | Android library | Phone↔receiver transport protocol (HTTP/JSON control), session manager and command queue, discovery/pairing primitives, Cast SDK bridge, token storage abstractions. | Encode media formats or embed a browser. |
+| `:core:proxy` | Android library | Local authenticated HTTP proxy, request replay with captured headers, HLS/DASH manifest and segment URL rewriting, Range relay, CORS bypass, LAN bind/token security. | Know about UI or Cast protocols. |
+| `:core:cast` | Android library | Phone↔receiver transport protocol (HTTP/JSON + WebSocket), handoff planner, session manager and command queue, receiving-side control server, discovery/pairing primitives, Cast SDK bridge, token storage abstractions. | Encode media formats or embed a browser. |
 
 ### Dependency graph
 
@@ -55,6 +55,7 @@ graph TD
     sniff --> playlist
     cast --> common
     cast --> playlist
+    cast --> proxy
     proxy --> common
     playlist --> common
 ```

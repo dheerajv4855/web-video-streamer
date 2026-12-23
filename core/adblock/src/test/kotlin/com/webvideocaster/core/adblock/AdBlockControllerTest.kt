@@ -245,4 +245,30 @@ class AdBlockControllerTest {
             controller.setFilterListEnabled("unknown", false)
             assertThat(controller.filterLists.value.engineLoaded).isTrue()
         }
+
+    @Test
+    fun silentBlockCheckDoesNotRecordStats() =
+        runTest {
+            engine.networkHandler = { _, _, _, _ -> BlockDecision(blocked = true) }
+            val controller = createController()
+            controller.initialize()
+
+            val blocked =
+                controller.isUrlBlockedSilently(
+                    "https://ads.example.com/stream.m3u8",
+                    "https://news.example/",
+                    "xmlhttprequest",
+                )
+            assertThat(blocked).isTrue()
+            assertThat(controller.stats.value.total.blockedRequests).isEqualTo(0L)
+
+            controller.setSiteEnabled("news.example", false)
+            assertThat(
+                controller.isUrlBlockedSilently(
+                    "https://ads.example.com/stream.m3u8",
+                    "https://news.example/",
+                    "xmlhttprequest",
+                ),
+            ).isFalse()
+        }
 }

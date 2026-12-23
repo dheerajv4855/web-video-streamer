@@ -1,0 +1,455 @@
+{
+  "blockRate": 68.7,
+  "blockedByRequestType": {
+    "document": 688,
+    "image": 1926,
+    "media": 2,
+    "other": 36,
+    "script": 407,
+    "stylesheet": 5,
+    "xmlhttprequest": 469
+  },
+  "blockedRequests": 3533,
+  "categories": [
+    {
+      "blockRate": 83.2,
+      "blockedRequests": 1293,
+      "category": "embed",
+      "totalRequests": 1555
+    },
+    {
+      "blockRate": 73.6,
+      "blockedRequests": 1692,
+      "category": "news",
+      "totalRequests": 2300
+    },
+    {
+      "blockRate": 42.6,
+      "blockedRequests": 548,
+      "category": "streaming",
+      "totalRequests": 1285
+    }
+  ],
+  "filterLists": [
+    "/tmp/wvc_lists/easylist.txt",
+    "/tmp/wvc_lists/easyprivacy.txt",
+    "/tmp/wvc_lists/ubo-filters.txt",
+    "/tmp/wvc_lists/brave-firstparty.txt"
+  ],
+  "generatedAt": "1797932303",
+  "parseErrors": 0,
+  "requestLog": "/tmp/adblock_spike_requests.json",
+  "sites": [
+    {
+      "blockRate": 77.9,
+      "blockedRequests": 370,
+      "category": "news",
+      "cosmeticSelectors": 490,
+      "name": "cnn",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 16,
+          "host": "simage2.pubmatic.com"
+        },
+        {
+          "count": 15,
+          "host": "cm.g.doubleclick.net"
+        },
+        {
+          "count": 14,
+          "host": "pagead2.googlesyndication.com"
+        },
+        {
+          "count": 12,
+          "host": "assets.bounceexchange.com"
+        },
+        {
+          "count": 12,
+          "host": "image2.pubmatic.com"
+        },
+        {
+          "count": 12,
+          "host": "pixel.rubiconproject.com"
+        },
+        {
+          "count": 11,
+          "host": "ad-delivery.net"
+        },
+        {
+          "count": 11,
+          "host": "dsum-sec.casalemedia.com"
+        }
+      ],
+      "totalRequests": 475
+    },
+    {
+      "blockRate": 48.4,
+      "blockedRequests": 167,
+      "category": "news",
+      "cosmeticSelectors": 481,
+      "name": "theverge",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 12,
+          "host": "s.amazon-adsystem.com"
+        },
+        {
+          "count": 11,
+          "host": "ad-delivery.net"
+        },
+        {
+          "count": 10,
+          "host": "www.theverge.com"
+        },
+        {
+          "count": 8,
+          "host": "dsum-sec.casalemedia.com"
+        },
+        {
+          "count": 8,
+          "host": "securepubads.g.doubleclick.net"
+        },
+        {
+          "count": 7,
+          "host": "ad.doubleclick.net"
+        },
+        {
+          "count": 7,
+          "host": "cm.g.doubleclick.net"
+        },
+        {
+          "count": 5,
+          "host": "match.adsrvr.org"
+        }
+      ],
+      "totalRequests": 345
+    },
+    {
+      "blockRate": 41.7,
+      "blockedRequests": 68,
+      "category": "news",
+      "cosmeticSelectors": 486,
+      "name": "bbc",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 8,
+          "host": "id5-sync.com"
+        },
+        {
+          "count": 7,
+          "host": "api.permutive.app"
+        },
+        {
+          "count": 4,
+          "host": "cookie-matching.mediarithmics.com"
+        },
+        {
+          "count": 4,
+          "host": "ib.adnxs.com"
+        },
+        {
+          "count": 4,
+          "host": "prebid.the-ozone-project.com"
+        },
+        {
+          "count": 3,
+          "host": "cdn.cxense.com"
+        },
+        {
+          "count": 3,
+          "host": "sb.scorecardresearch.com"
+        },
+        {
+          "count": 3,
+          "host": "securepubads.g.doubleclick.net"
+        }
+      ],
+      "totalRequests": 163
+    },
+    {
+      "blockRate": 82.5,
+      "blockedRequests": 1087,
+      "category": "news",
+      "cosmeticSelectors": 487,
+      "name": "apnews",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 37,
+          "host": "live.primis.tech"
+        },
+        {
+          "count": 33,
+          "host": "cm.g.doubleclick.net"
+        },
+        {
+          "count": 27,
+          "host": "match.adsrvr.org"
+        },
+        {
+          "count": 26,
+          "host": "dsum-sec.casalemedia.com"
+        },
+        {
+          "count": 26,
+          "host": "x.bidswitch.net"
+        },
+        {
+          "count": 23,
+          "host": "s.amazon-adsystem.com"
+        },
+        {
+          "count": 22,
+          "host": "ib.adnxs.com"
+        },
+        {
+          "count": 20,
+          "host": "eb2.3lift.com"
+        }
+      ],
+      "totalRequests": 1317
+    },
+    {
+      "blockRate": 57.8,
+      "blockedRequests": 498,
+      "category": "streaming",
+      "cosmeticSelectors": 5,
+      "name": "twitch",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 26,
+          "host": "s.amazon-adsystem.com"
+        },
+        {
+          "count": 23,
+          "host": "cm.g.doubleclick.net"
+        },
+        {
+          "count": 21,
+          "host": "usersync.gumgum.com"
+        },
+        {
+          "count": 19,
+          "host": "x.bidswitch.net"
+        },
+        {
+          "count": 15,
+          "host": "pixel.rubiconproject.com"
+        },
+        {
+          "count": 14,
+          "host": "match.adsrvr.org"
+        },
+        {
+          "count": 13,
+          "host": "simage2.pubmatic.com"
+        },
+        {
+          "count": 13,
+          "host": "sync.1rx.io"
+        }
+      ],
+      "totalRequests": 861
+    },
+    {
+      "blockRate": 16.5,
+      "blockedRequests": 47,
+      "category": "streaming",
+      "cosmeticSelectors": 477,
+      "name": "vimeo",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 28,
+          "host": "browser-intake-datadoghq.com"
+        },
+        {
+          "count": 6,
+          "host": "bat.bing.com"
+        },
+        {
+          "count": 2,
+          "host": "web-sdk-cdn.singular.net"
+        },
+        {
+          "count": 2,
+          "host": "www.googletagmanager.com"
+        },
+        {
+          "count": 1,
+          "host": "analytics.google.com"
+        },
+        {
+          "count": 1,
+          "host": "arclight.vimeo.com"
+        },
+        {
+          "count": 1,
+          "host": "o6787.ingest.us.sentry.io"
+        },
+        {
+          "count": 1,
+          "host": "sdk-api-v1.singular.net"
+        }
+      ],
+      "totalRequests": 284
+    },
+    {
+      "blockRate": 2.1,
+      "blockedRequests": 3,
+      "category": "streaming",
+      "cosmeticSelectors": 483,
+      "name": "dailymotion",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 1,
+          "host": "imasdk.googleapis.com"
+        },
+        {
+          "count": 1,
+          "host": "pebed.dm-event.net"
+        },
+        {
+          "count": 1,
+          "host": "webed.dm-event.net"
+        }
+      ],
+      "totalRequests": 140
+    },
+    {
+      "blockRate": 87.6,
+      "blockedRequests": 510,
+      "category": "embed",
+      "cosmeticSelectors": 484,
+      "name": "9gag",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 26,
+          "host": "cm.g.doubleclick.net"
+        },
+        {
+          "count": 14,
+          "host": "pbsj.bricks-co.com"
+        },
+        {
+          "count": 14,
+          "host": "sync.sparteo.com"
+        },
+        {
+          "count": 13,
+          "host": "ad-delivery.net"
+        },
+        {
+          "count": 13,
+          "host": "onetag-sys.com"
+        },
+        {
+          "count": 13,
+          "host": "pixel.rubiconproject.com"
+        },
+        {
+          "count": 11,
+          "host": "grid-bidder.criteo.com"
+        },
+        {
+          "count": 11,
+          "host": "ups.analytics.yahoo.com"
+        }
+      ],
+      "totalRequests": 582
+    },
+    {
+      "blockRate": 78.4,
+      "blockedRequests": 476,
+      "category": "embed",
+      "cosmeticSelectors": 485,
+      "name": "weather",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 24,
+          "host": "cm.g.doubleclick.net"
+        },
+        {
+          "count": 19,
+          "host": "dsum-sec.casalemedia.com"
+        },
+        {
+          "count": 17,
+          "host": "s.seedtag.com"
+        },
+        {
+          "count": 14,
+          "host": "match.adsrvr.org"
+        },
+        {
+          "count": 13,
+          "host": "pixel.rubiconproject.com"
+        },
+        {
+          "count": 13,
+          "host": "ssp-sync.criteo.com"
+        },
+        {
+          "count": 12,
+          "host": "x.bidswitch.net"
+        },
+        {
+          "count": 11,
+          "host": "images.taboola.com"
+        }
+      ],
+      "totalRequests": 607
+    },
+    {
+      "blockRate": 83.9,
+      "blockedRequests": 307,
+      "category": "embed",
+      "cosmeticSelectors": 481,
+      "name": "genius",
+      "parseErrors": 0,
+      "topBlockedHosts": [
+        {
+          "count": 20,
+          "host": "cm.g.doubleclick.net"
+        },
+        {
+          "count": 17,
+          "host": "pagead2.googlesyndication.com"
+        },
+        {
+          "count": 12,
+          "host": "assets.bounceexchange.com"
+        },
+        {
+          "count": 9,
+          "host": "pixel.rubiconproject.com"
+        },
+        {
+          "count": 8,
+          "host": "dsum-sec.casalemedia.com"
+        },
+        {
+          "count": 7,
+          "host": "dt.adsafeprotected.com"
+        },
+        {
+          "count": 7,
+          "host": "securepubads.g.doubleclick.net"
+        },
+        {
+          "count": 7,
+          "host": "token.rubiconproject.com"
+        }
+      ],
+      "totalRequests": 366
+    }
+  ],
+  "totalRequests": 5140
+}

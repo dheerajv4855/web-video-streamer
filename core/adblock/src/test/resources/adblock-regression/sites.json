@@ -1,0 +1,659 @@
+{
+  "sites": [
+    {
+      "host": "cnn.com",
+      "category": "news",
+      "minBlockRate": 0.333,
+      "requests": [
+        {
+          "url": "https://www.cnn.com/2026/12/22/index.html",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://cdn.cnn.com/cnnnext/static/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://ad.doubleclick.net/ddm/ad/cnn.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://cdn.krxd.net/controltag.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://images.cnn.com/hero.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "theverge.com",
+      "category": "news",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://www.theverge.com/tech",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://cdn.vox-cdn.com/static/bundle.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://googlesyndication.com/pagead/js/adsbygoogle.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://cdn.taboola.com/libtrc/theverge/loader.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://www.theverge.com/_next/image?url=hero.webp",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "bbc.com",
+      "category": "news",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://www.bbc.com/news/world",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://static.bbci.co.uk/frameworks/requirejs.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://securepubads.g.doubleclick.net/gampad/ads",
+          "type": "xmlhttprequest",
+          "blocked": true
+        },
+        {
+          "url": "https://static.chartbeat.com/js/chartbeat.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/news/976/cpsprodpb/photo.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "apnews.com",
+      "category": "news",
+      "minBlockRate": 0.333,
+      "requests": [
+        {
+          "url": "https://apnews.com/hub/technology",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://apnews.com/assets/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://c.amazon-adsystem.com/aax2/apstag.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://apnews.com/collect?event=view",
+          "type": "xmlhttprequest",
+          "blocked": false
+        },
+        {
+          "url": "https://sb.scorecardresearch.com/beacon.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://dims.apnews.com/photo.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "reuters.com",
+      "category": "news",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://www.reuters.com/world/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://www.reuters.com/pf/resources/js/main.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://static.criteo.net/js/ld/publishertag.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://www.reuters.com/resizer/image.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "weather.com",
+      "category": "embed",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://weather.com/forecast",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://weather.com/static/js/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://ads.yahoo.com/ads/weather.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://s.yimg.com/rz/stage/p/weather.png",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "9gag.com",
+      "category": "embed",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://9gag.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://9gag.com/static/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://cm.g.doubleclick.net/pixel",
+          "type": "image",
+          "blocked": true
+        },
+        {
+          "url": "https://cdn.taboola.com/libtrc/9gag/loader.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://img-9gag-fun.9cache.com/photo.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "genius.com",
+      "category": "embed",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://genius.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://genius.com/static/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://s.amazon-adsystem.com/ads/genius.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://static.hotjar.com/c/hotjar.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://t2.genius.com/unsafe/cover.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "twitch.tv",
+      "category": "streaming",
+      "minBlockRate": 0.2,
+      "requests": [
+        {
+          "url": "https://www.twitch.tv/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://static.twitchcdn.net/assets/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://ads.pubmatic.com/AdServer/js/pwt/twitch.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://video-weaver.nyc01.hls.ttvnw.net/v1/playlist.m3u8",
+          "type": "xmlhttprequest",
+          "blocked": false
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/ttv-boxart/game.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "vimeo.com",
+      "category": "streaming",
+      "minBlockRate": 0.25,
+      "requests": [
+        {
+          "url": "https://vimeo.com/76979871",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://f.vimeocdn.com/js/player.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://adservice.google.com/ads/vimeo.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://skyfire.vimeocdn.com/segment.m4s",
+          "type": "media",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "dailymotion.com",
+      "category": "streaming",
+      "minBlockRate": 0.0,
+      "requests": [
+        {
+          "url": "https://www.dailymotion.com/video/x8abc",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://static1.dmcdn.net/js/player.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://ads.dailymotion.com/ad.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://www.dailymotion.com/cdn/manifest.m3u8",
+          "type": "xmlhttprequest",
+          "blocked": false
+        },
+        {
+          "url": "https://static1.dmcdn.net/thumb.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "youtube.com",
+      "category": "streaming",
+      "minBlockRate": 0.333,
+      "requests": [
+        {
+          "url": "https://www.youtube.com/watch?v=abc123",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://www.youtube.com/s/player/base.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://www.youtube.com/api/stats/ads?ad_type=video",
+          "type": "xmlhttprequest",
+          "blocked": true
+        },
+        {
+          "url": "https://www.youtube.com/pagead/adview",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://i.ytimg.com/vi/abc123/hqdefault.jpg",
+          "type": "image",
+          "blocked": false
+        },
+        {
+          "url": "https://manifest.googlevideo.com/api/manifest/hls",
+          "type": "xmlhttprequest",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "facebook.com",
+      "category": "social",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://www.facebook.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://static.xx.fbcdn.net/rsrc.php/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://www.facebook.com/tr?id=123&ev=PageView",
+          "type": "image",
+          "blocked": true
+        },
+        {
+          "url": "https://www.facebook.com/ajax/bz?__a=1",
+          "type": "xmlhttprequest",
+          "blocked": true
+        },
+        {
+          "url": "https://scontent.xx.fbcdn.net/photo.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "reddit.com",
+      "category": "social",
+      "minBlockRate": 0.2,
+      "requests": [
+        {
+          "url": "https://www.reddit.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://www.redditstatic.com/desktop2x/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://www.reddit.com/svc/shreddit/ads/promo",
+          "type": "xmlhttprequest",
+          "blocked": true
+        },
+        {
+          "url": "https://www.reddit.com/svc/shreddit/feed",
+          "type": "xmlhttprequest",
+          "blocked": false
+        },
+        {
+          "url": "https://preview.redd.it/thumb.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "tiktok.com",
+      "category": "social",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://www.tiktok.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://sf16-website-login.neutral.ttwstatic.com/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://www.tiktok.com/api/ad/report",
+          "type": "xmlhttprequest",
+          "blocked": true
+        },
+        {
+          "url": "https://analytics.tiktok.com/i18n/pixel/events.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://p16-sign.tiktokcdn.com/cover.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "linkedin.com",
+      "category": "social",
+      "minBlockRate": 0.25,
+      "requests": [
+        {
+          "url": "https://www.linkedin.com/feed/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://static.licdn.com/aero-v1/sc/h/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://www.linkedin.com/li/ts?t=1",
+          "type": "xmlhttprequest",
+          "blocked": true
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/profile.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "amazon.com",
+      "category": "shopping",
+      "minBlockRate": 0.4,
+      "requests": [
+        {
+          "url": "https://www.amazon.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://images-na.ssl-images-amazon.com/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://www.amazon.com/gp/ads/display.html",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://s.amazon-adsystem.com/iu3?d=amazon",
+          "type": "image",
+          "blocked": true
+        },
+        {
+          "url": "https://m.media-amazon.com/images/product.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "espn.com",
+      "category": "sports",
+      "minBlockRate": 0.333,
+      "requests": [
+        {
+          "url": "https://www.espn.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://a.espncdn.com/static/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://a.espncdn.com/photo/hero.jpg",
+          "type": "image",
+          "blocked": false
+        },
+        {
+          "url": "https://media.video-cdn.espn.com/master.m3u8",
+          "type": "xmlhttprequest",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "nbcsports.com",
+      "category": "sports",
+      "minBlockRate": 0.333,
+      "requests": [
+        {
+          "url": "https://www.nbcsports.com/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://www.nbcsports.com/static/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://ads.rubiconproject.com/ad/nbc.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://cdn.branch.io/branch.js",
+          "type": "script",
+          "blocked": true
+        },
+        {
+          "url": "https://nbcsports.com/media/manifest.m3u8",
+          "type": "xmlhttprequest",
+          "blocked": false
+        },
+        {
+          "url": "https://nbcsports.com/images/hero.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    },
+    {
+      "host": "pbs.org",
+      "category": "iptv",
+      "minBlockRate": 0.2,
+      "requests": [
+        {
+          "url": "https://www.pbs.org/show/",
+          "type": "document",
+          "blocked": false
+        },
+        {
+          "url": "https://www.pbs.org/static/js/app.js",
+          "type": "script",
+          "blocked": false
+        },
+        {
+          "url": "https://pubads.g.doubleclick.net/gampad/ads",
+          "type": "xmlhttprequest",
+          "blocked": true
+        },
+        {
+          "url": "https://www.pbs.org/api/stream.m3u8",
+          "type": "xmlhttprequest",
+          "blocked": false
+        },
+        {
+          "url": "https://image.pbs.org/hero.jpg",
+          "type": "image",
+          "blocked": false
+        }
+      ]
+    }
+  ]
+}

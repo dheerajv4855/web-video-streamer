@@ -10,6 +10,7 @@ local.properties
 
 # IDE
 .idea/
+node_modules/
 *.iml
 .DS_Store
 

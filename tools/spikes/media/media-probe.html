@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>WVC Media Probe</title>
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body>
+    <h1>WVC Media Probe</h1>
+    <video id="probe-video" poster="/static/poster.jpg" preload="metadata">
+      <source src="/media/source.webm" type="video/webm" />
+    </video>
+    <audio id="probe-audio" src="/media/source.mp3" preload="metadata"></audio>
+    <script>
+      (async () => {
+        try {
+          await fetch('/hls/master.m3u8', { headers: { 'X-Probe': 'hls' } });
+        } catch (error) {}
+        try {
+          await fetch('/hls/segment-1.m4s');
+        } catch (error) {}
+        try {
+          await fetch('/video/movie.mp4');
+        } catch (error) {}
+        try {
+          const xhr = new XMLHttpRequest();
+          xhr.open('GET', '/dash/manifest.mpd');
+          xhr.send();
+        } catch (error) {}
+        try {
+          const mediaSource = new MediaSource();
+          const video = document.getElementById('probe-video');
+          const blobUrl = URL.createObjectURL(mediaSource);
+          video.src = blobUrl;
+          mediaSource.addEventListener('sourceopen', () => {
+            try {
+              mediaSource.addSourceBuffer('video/mp4; codecs="avc1.42E01E"');
+            } catch (error) {}
+            window.__probeBlobUrl = blobUrl;
+            document.title = 'WVC Media Probe Ready';
+          });
+        } catch (error) {}
+      })();
+    </script>
+  </body>
+</html>

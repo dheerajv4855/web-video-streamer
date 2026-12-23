@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-12-22T09:39:01.547Z",
+  "pageTitle": "WVC Media Probe Ready",
+  "networkRequests": [
+    {
+      "url": "http://127.0.0.1:54455/fixture.html",
+      "resourceType": "document",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/static/app.css",
+      "resourceType": "stylesheet",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/static/poster.jpg",
+      "resourceType": "image",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/hls/master.m3u8",
+      "resourceType": "fetch",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/media/source.webm",
+      "resourceType": "media",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/media/source.mp3",
+      "resourceType": "media",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/hls/segment-1.m4s",
+      "resourceType": "fetch",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/video/movie.mp4",
+      "resourceType": "fetch",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:54455/dash/manifest.mpd",
+      "resourceType": "xhr",
+      "method": "GET"
+    }
+  ],
+  "jsHooks": {
+    "fetch": [
+      {
+        "url": "/hls/master.m3u8",
+        "method": "GET",
+        "headers": {
+          "X-Probe": "hls"
+        }
+      },
+      {
+        "url": "/hls/segment-1.m4s",
+        "method": "GET",
+        "headers": null
+      },
+      {
+        "url": "/video/movie.mp4",
+        "method": "GET",
+        "headers": null
+      }
+    ],
+    "xhr": [
+      {
+        "url": "/dash/manifest.mpd",
+        "method": "GET"
+      }
+    ],
+    "mediaSource": [
+      {
+        "mime": "video/mp4; codecs=\"avc1.42E01E\""
+      }
+    ],
+    "objectUrls": [
+      {
+        "url": "blob:http://127.0.0.1:54455/5b5b54f1-f626-4cf9-a27a-86d5a74f966e",
+        "isMediaSource": true
+      }
+    ],
+    "video": [
+      {
+        "id": "probe-video",
+        "src": "blob:http://127.0.0.1:54455/5b5b54f1-f626-4cf9-a27a-86d5a74f966e",
+        "currentSrc": "blob:http://127.0.0.1:54455/5b5b54f1-f626-4cf9-a27a-86d5a74f966e",
+        "poster": "/static/poster.jpg",
+        "sources": [
+          "/media/source.webm"
+        ]
+      }
+    ],
+    "audio": [
+      {
+        "id": "probe-audio",
+        "src": "/media/source.mp3",
+        "currentSrc": "http://127.0.0.1:54455/media/source.mp3"
+      }
+    ]
+  }
+}

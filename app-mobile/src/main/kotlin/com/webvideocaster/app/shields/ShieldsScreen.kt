@@ -11,12 +11,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -29,15 +27,12 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.webvideocaster.app.R
+import com.webvideocaster.app.ui.components.ToggleRow
 import com.webvideocaster.core.adblock.AdBlockRuntime
-import com.webvideocaster.core.adblock.filters.FilterListManagerState
-import com.webvideocaster.core.adblock.filters.FilterListSource
-import com.webvideocaster.core.adblock.filters.FilterListStatus
 import com.webvideocaster.core.adblock.shields.BlockedStatsSnapshot
 import com.webvideocaster.core.adblock.shields.SiteHost
 import com.webvideocaster.core.adblock.shields.SiteShieldsConfig
@@ -48,13 +43,14 @@ import kotlinx.coroutines.launch
 fun ShieldsScreen(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
+    initialSite: String = "example.com",
 ) {
     val context = LocalContext.current
     val controller = remember { AdBlockRuntime.get(context).controller }
     val settings by controller.siteSettings.collectAsStateWithLifecycle()
     val stats by controller.stats.collectAsStateWithLifecycle()
     val filterLists by controller.filterLists.collectAsStateWithLifecycle()
-    var siteInput by rememberSaveable { mutableStateOf("example.com") }
+    var siteInput by rememberSaveable(initialSite) { mutableStateOf(initialSite) }
     val site = SiteHost.key(siteInput)
     val config = settings[site] ?: SiteShieldsConfig.defaultFor(site)
     val siteStats = stats.statsFor(site)
@@ -98,7 +94,7 @@ fun ShieldsScreen(
                 onReset = { controller.resetStats() },
             )
 
-            FilterListsCard(
+            FilterListsSection(
                 state = filterLists,
                 onToggle = { listId, enabled ->
                     scope.launch { controller.setFilterListEnabled(listId, enabled) }
@@ -207,117 +203,5 @@ private fun StatsCard(
                 Text(text = stringResource(R.string.reset_stats))
             }
         }
-    }
-}
-
-@Suppress("FunctionNaming")
-@Composable
-private fun FilterListsCard(
-    state: FilterListManagerState,
-    onToggle: (String, Boolean) -> Unit,
-    onUpdate: () -> Unit,
-) {
-    Card(modifier = Modifier.fillMaxWidth()) {
-        Column(
-            modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(4.dp),
-        ) {
-            Text(
-                text = stringResource(R.string.filter_lists_section),
-                style = MaterialTheme.typography.titleMedium,
-            )
-            when {
-                !state.engineAvailable -> {
-                    Text(text = stringResource(R.string.engine_unavailable))
-                }
-                state.engineLoaded -> {
-                    Text(text = stringResource(R.string.engine_loaded))
-                }
-                else -> {
-                    Text(text = stringResource(R.string.engine_loading))
-                }
-            }
-            if (state.lists.isEmpty()) {
-                Text(text = stringResource(R.string.filter_lists_loading))
-            } else {
-                state.lists.forEach { status ->
-                    FilterListRow(status = status, onToggle = onToggle)
-                }
-            }
-            if (state.isUpdating) {
-                Text(text = stringResource(R.string.filter_lists_updating))
-            }
-            state.error?.let { error ->
-                Text(
-                    text = error,
-                    color = MaterialTheme.colorScheme.error,
-                    style = MaterialTheme.typography.bodySmall,
-                )
-            }
-            Spacer(modifier = Modifier.height(4.dp))
-            Button(
-                onClick = onUpdate,
-                enabled = !state.isUpdating,
-            ) {
-                Text(text = stringResource(R.string.filter_lists_update))
-            }
-        }
-    }
-}
-
-@Suppress("FunctionNaming")
-@Composable
-private fun FilterListRow(
-    status: FilterListStatus,
-    onToggle: (String, Boolean) -> Unit,
-) {
-    val sourceLabel =
-        when (status.source) {
-            FilterListSource.BUNDLED -> stringResource(R.string.filter_list_status_bundled)
-            FilterListSource.CACHE -> stringResource(R.string.filter_list_status_cached)
-            FilterListSource.MISSING -> stringResource(R.string.filter_list_status_missing)
-        }
-    val subtitle =
-        pluralStringResource(
-            R.plurals.filter_list_status,
-            status.ruleCount,
-            sourceLabel,
-            status.ruleCount,
-        )
-    ToggleRow(
-        title = status.descriptor.title,
-        subtitle = status.lastError?.let { "$subtitle • $it" } ?: subtitle,
-        checked = status.enabled,
-        onCheckedChange = { enabled -> onToggle(status.descriptor.id, enabled) },
-    )
-}
-
-@Suppress("FunctionNaming")
-@Composable
-private fun ToggleRow(
-    title: String,
-    checked: Boolean,
-    onCheckedChange: (Boolean) -> Unit,
-    subtitle: String? = null,
-    enabled: Boolean = true,
-) {
-    Row(
-        modifier = Modifier.fillMaxWidth(),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Column(modifier = Modifier.weight(1f)) {
-            Text(text = title)
-            if (subtitle != null) {
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodySmall,
-                )
-            }
-        }
-        Switch(
-            checked = checked,
-            onCheckedChange = onCheckedChange,
-            enabled = enabled,
-        )
     }
 }

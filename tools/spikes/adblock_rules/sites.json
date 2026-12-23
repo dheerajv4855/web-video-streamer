@@ -1,0 +1,12 @@
+[
+  { "name": "cnn", "category": "news", "url": "https://www.cnn.com/" },
+  { "name": "theverge", "category": "news", "url": "https://www.theverge.com/" },
+  { "name": "bbc", "category": "news", "url": "https://www.bbc.com/news" },
+  { "name": "apnews", "category": "news", "url": "https://apnews.com/" },
+  { "name": "twitch", "category": "streaming", "url": "https://www.twitch.tv/" },
+  { "name": "vimeo", "category": "streaming", "url": "https://vimeo.com/76979871" },
+  { "name": "dailymotion", "category": "streaming", "url": "https://www.dailymotion.com/" },
+  { "name": "9gag", "category": "embed", "url": "https://9gag.com/" },
+  { "name": "weather", "category": "embed", "url": "https://weather.com/" },
+  { "name": "genius", "category": "embed", "url": "https://genius.com/" }
+]

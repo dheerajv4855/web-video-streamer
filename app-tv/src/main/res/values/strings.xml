@@ -1,3 +1,51 @@
 <resources>
     <string name="app_name">Web Video Caster TV</string>
+    <string name="tv_channel_name">Casting</string>
+    <string name="tv_ready_notification_text">Ready to cast</string>
+    <string name="tv_casting_notification_text">Casting: %1$s</string>
+
+    <string name="tv_connection_title">%1$s</string>
+    <string name="tv_connection_subtitle">Scan this QR code with the Web Video Caster app on your phone</string>
+    <string name="tv_qr_content_description">Pairing QR code</string>
+    <string name="tv_qr_unavailable">QR code unavailable</string>
+    <string name="tv_host_port">Address: %1$s:%2$d</string>
+    <string name="tv_pairing_code">Pairing code: %1$s</string>
+    <string name="tv_new_code">New code</string>
+    <string name="tv_settings">Settings</string>
+    <string name="tv_waiting">Waiting for a phone to connect…</string>
+    <string name="tv_paired_devices">Paired devices</string>
+    <string name="tv_no_paired_devices">No paired devices yet</string>
+
+    <string name="tv_settings_title">Settings</string>
+    <string name="tv_back">Back</string>
+    <string name="tv_device_name">Device name</string>
+    <string name="tv_save">Save</string>
+    <string name="tv_auto_discovery_on">Auto-discovery: On</string>
+    <string name="tv_auto_discovery_off">Auto-discovery: Off</string>
+    <string name="tv_allowed_devices">Allowed devices</string>
+    <string name="tv_revoke">Revoke</string>
+
+    <string name="tv_player_play">Play</string>
+    <string name="tv_player_pause">Pause</string>
+    <string name="tv_player_back_10">-10s</string>
+    <string name="tv_player_forward_10">+10s</string>
+    <string name="tv_player_subtitles">Subtitles</string>
+    <string name="tv_player_subtitles_off">Subtitles off</string>
+    <string name="tv_player_no_subtitles">No subtitles available</string>
+    <string name="tv_player_exit">Stop casting</string>
+    <string name="tv_player_retry">Retry</string>
+    <string name="tv_player_buffering">Buffering…</string>
+    <string name="tv_player_queue_count">Queue: %1$d</string>
+    <string name="tv_player_resolution">%1$dx%2$d</string>
+    <string name="tv_player_position">%1$s / %2$s</string>
+    <string name="tv_error_network">Network error. Check the connection and try again.</string>
+    <string name="tv_error_auth">The stream could not be authorized (HTTP 401/403).</string>
+    <string name="tv_error_drm">This stream is DRM-protected and cannot be played on this device.</string>
+    <string name="tv_error_generic">Playback failed.</string>
+    <string name="cast_connect_app_id">REPLACE_WITH_CAST_CONNECT_APP_ID</string>
+
+    <string name="tv_diagnostics_opt_in_on">Local crash reports: On</string>
+    <string name="tv_diagnostics_opt_in_off">Local crash reports: Off</string>
+    <string name="tv_diagnostics_clear">Clear stored diagnostics</string>
+    <string name="tv_diagnostics_hint">Crash reports and logs are stored only on this TV and never uploaded. Off by default.</string>
 </resources>

@@ -118,6 +118,19 @@ class AdBlockController(
 
     fun evaluateNetworkRequest(request: NetworkRequest): NetworkDecision = requestInterceptor.intercept(request)
 
+    fun isUrlBlockedSilently(
+        url: String,
+        sourceUrl: String,
+        requestType: String,
+    ): Boolean {
+        val host = SiteHost.fromUrl(sourceUrl).ifBlank { SiteHost.fromUrl(url) }
+        val config = shieldsSettings.get(host)
+        val protectionEnabled = config.shieldsEnabled && config.blockAdsAndTrackers
+        return engine.isAvailable &&
+            protectionEnabled &&
+            engine.checkNetworkRequest(url, sourceUrl, requestType).blocked
+    }
+
     fun evaluateNavigation(
         url: String,
         pageUrl: String?,

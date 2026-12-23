@@ -47,10 +47,13 @@ ktlint {
 dependencies {
     implementation(project(":core:common"))
     implementation(project(":core:playlist"))
+    implementation(project(":core:proxy"))
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.androidx.security.crypto)
 
     testImplementation(libs.junit)
     testImplementation(libs.truth)
     testImplementation(libs.turbine)
     testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.org.json)
 }
