@@ -1,5 +1,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">Web Video Caster</string>
+    <string name="app_name">ZapVideoStreamer</string>
+    <string name="startup_tv_banner_title">Stream videos to your TV</string>
+    <string name="startup_tv_banner_body">Download the ZapVideoStreamer TV receiver app on your Android TV from Google Play.</string>
+    <string name="startup_tv_banner_hint">Then open Cast devices from the menu to pair your TV.</string>
+    <string name="startup_tv_banner_continue">Continue</string>
+    <string name="startup_tv_banner_countdown">Auto-dismissing in %1$d s</string>
     <string name="placeholder_subtitle">Browser, media sniffer, and caster setup in progress</string>
     <string name="open_shields">Shields</string>
     <string name="shields_title">Shields</string>
@@ -126,6 +131,9 @@
     <string name="media_detected_title">Detected on this page</string>
     <string name="media_star">Star media for later</string>
     <string name="media_unstar">Remove star</string>
+    <string name="media_playable">Playable</string>
+    <string name="media_not_playable">Not playable</string>
+    <string name="media_checking">Checking…</string>
     <string name="media_unknown_title">Untitled stream</string>
     <string name="media_encrypted">Encrypted</string>
     <string name="media_drm">DRM protected</string>

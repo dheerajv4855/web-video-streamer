@@ -17,12 +17,12 @@ val keystoreProperties =
 val hasReleaseKeystore = keystorePropertiesFile.exists()
 
 android {
-    namespace = "com.webvideocaster.app"
+    namespace = "com.zapvideostreamer.app"
     compileSdk = libs.versions.compileSdk.get().toInt()
     compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     defaultConfig {
-        applicationId = "com.webvideocaster.app"
+        applicationId = "com.zapvideostreamer.app"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
         versionCode = 1

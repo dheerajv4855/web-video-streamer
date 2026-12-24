@@ -1,7 +1,7 @@
 <resources>
-    <style name="Theme.WebVideoCaster" parent="android:style/Theme.Material.Light.NoActionBar" />
+    <style name="Theme.ZapVideoStreamer" parent="android:style/Theme.Material.Light.NoActionBar" />
 
-    <style name="Theme.WebVideoCaster.CastButton" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="Theme.ZapVideoStreamer.CastButton" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="colorPrimary">@color/ic_launcher_background</item>
         <item name="colorPrimaryDark">@color/ic_launcher_background</item>
         <item name="colorAccent">@color/ic_launcher_background</item>

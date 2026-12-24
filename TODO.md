@@ -1,4 +1,4 @@
-# Web Video Caster (ad-free) — Implementation TODO
+# ZapVideoStreamer (ad-free) — Implementation TODO
 
 Goal: Android phone app (ad-blocked browser + media sniffer + caster) and Android TV receiver app.
 MVP target: browse web pages in an embedded browser with Brave-level ad blocking, detect playable media (HLS/MP4/DASH), cast to Android TV and Chromecast.

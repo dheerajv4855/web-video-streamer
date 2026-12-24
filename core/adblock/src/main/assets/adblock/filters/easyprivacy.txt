@@ -1,4 +1,4 @@
-! Title: Web Video Caster bundled EasyPrivacy subset
+! Title: ZapVideoStreamer bundled EasyPrivacy subset
 ! Bootstrap privacy rules. The filter list manager replaces this with the
 ! full list from https://easylist.to/easylist/easyprivacy.txt on update.
 ||google-analytics.com^

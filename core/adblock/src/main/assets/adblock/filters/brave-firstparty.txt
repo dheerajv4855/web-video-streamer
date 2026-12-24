@@ -1,4 +1,4 @@
-! Title: Web Video Caster bundled Brave first-party filter subset
+! Title: ZapVideoStreamer bundled Brave first-party filter subset
 ! Bootstrap first-party ad/tracker rules. The filter list manager replaces
 ! this with Brave's full brave-firstparty list on update.
 ||youtube.com/api/stats/ads$xmlhttprequest

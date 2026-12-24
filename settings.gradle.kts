@@ -20,7 +20,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "web-video-caster-free"
+rootProject.name = "zapvideostreamer"
 
 include(
     ":app-mobile",

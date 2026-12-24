@@ -116,7 +116,7 @@ val cargoBuildHost =
     }
 
 android {
-    namespace = "com.webvideocaster.core.adblock"
+    namespace = "com.zapvideostreamer.core.adblock"
     compileSdk = libs.versions.compileSdk.get().toInt()
     compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 

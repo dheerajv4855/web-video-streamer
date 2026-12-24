@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.webvideocaster.core.cast"
+    namespace = "com.zapvideostreamer.core.cast"
     compileSdk = libs.versions.compileSdk.get().toInt()
     compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 

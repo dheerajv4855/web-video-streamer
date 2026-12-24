@@ -106,7 +106,7 @@ and a Compose shields UI in `:app-mobile`.
 - `app-mobile` exposes a Shields screen with per-site switches, blocked
   statistics, filter list enable/disable toggles, list update status, and the
   manual update button. The app initializes `AdBlockRuntime` in
-  `WebVideoCasterApplication`.
+  `ZapVideoStreamerApplication`.
 
 ## DNS/VPN filtering evaluation
 

@@ -13,7 +13,7 @@ cd "$TMP" && npm init -y && npm install playwright-core@1.66.1
 # Playwright cache layout on macOS. Override for other machines.
 export CHROME_PATH="$HOME/Library/Caches/ms-playwright/chromium-1200/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
 export NODE_PATH="$TMP/node_modules"
-cd /path/to/web-video-caster-free
+cd /path/to/zapvideostreamer
 
 # 2. Capture requests from 10 sites (edit sites.json to change the set)
 node tools/spikes/adblock_rules/capture_requests.js /tmp/adblock-spike-requests.json

@@ -1,6 +1,6 @@
 # Architecture
 
-Web Video Caster (ad-free) is a two-app Android system:
+ZapVideoStreamer (ad-free) is a two-app Android system:
 
 - **Phone app (`:app-mobile`)** — an embedded browser with network/cosmetic ad blocking,
   media sniffing, playlist parsing, and casting controls.

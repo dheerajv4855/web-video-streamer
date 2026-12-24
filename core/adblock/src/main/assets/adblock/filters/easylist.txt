@@ -1,4 +1,4 @@
-! Title: Web Video Caster bundled EasyList subset
+! Title: ZapVideoStreamer bundled EasyList subset
 ! Bootstrap ad blocking rules. The filter list manager replaces this with the
 ! full list from https://easylist.to/easylist/easylist.txt on update.
 ||doubleclick.net^

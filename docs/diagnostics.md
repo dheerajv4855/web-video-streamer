@@ -1,6 +1,6 @@
 # Structured Logging & Opt-in Crash Reporting
 
-Core types live in `:core:common` (`com.webvideocaster.core.common.logging`):
+Core types live in `:core:common` (`com.zapvideostreamer.core.common.logging`):
 
 - `StructuredLogger` keeps a bounded in-memory ring buffer (default 250 entries),
   emits to an optional sink, and formats entries as `LEVEL/tag: message key=value`.
@@ -11,12 +11,12 @@ Core types live in `:core:common` (`com.webvideocaster.core.common.logging`):
 
 App wiring:
 
-- Mobile: `com.webvideocaster.app.diagnostics.AppDiagnostics` installs the default
+- Mobile: `com.zapvideostreamer.app.diagnostics.AppDiagnostics` installs the default
   uncaught-exception handler, forwards entries to logcat (`WVC/<tag>`), and mirrors
   WARN/ERROR entries to `files/diagnostics/crashes/events.log` only when the user
   opts in. Crash stack traces go to `files/diagnostics/crashes/crash-<ts>.log`
   (local only). Toggle and clear are in Settings → Diagnostics & crash reports.
-- TV: `com.webvideocaster.tv.receiver.TvDiagnostics` provides the same opt-in local
+- TV: `com.zapvideostreamer.tv.receiver.TvDiagnostics` provides the same opt-in local
   crash storage and logcat sink (`WVC-TV/<tag>`); toggle and clear are in TV Settings.
 - Both default to **off** and never upload anything.
 

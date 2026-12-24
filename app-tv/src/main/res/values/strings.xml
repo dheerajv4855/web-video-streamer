@@ -1,11 +1,11 @@
 <resources>
-    <string name="app_name">Web Video Caster TV</string>
+    <string name="app_name">ZapVideoStreamer TV</string>
     <string name="tv_channel_name">Casting</string>
     <string name="tv_ready_notification_text">Ready to cast</string>
     <string name="tv_casting_notification_text">Casting: %1$s</string>
 
     <string name="tv_connection_title">%1$s</string>
-    <string name="tv_connection_subtitle">Scan this QR code with the Web Video Caster app on your phone</string>
+    <string name="tv_connection_subtitle">Scan this QR code with the ZapVideoStreamer app on your phone</string>
     <string name="tv_qr_content_description">Pairing QR code</string>
     <string name="tv_qr_unavailable">QR code unavailable</string>
     <string name="tv_host_port">Address: %1$s:%2$d</string>

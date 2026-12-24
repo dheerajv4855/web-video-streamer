@@ -53,7 +53,7 @@ fn parse_string_array(json: &str) -> Result<Vec<String>> {
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeCreate(
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeCreate(
     _env: JNIEnv,
     _class: JClass,
 ) -> jlong {
@@ -61,7 +61,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeDestroy(
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeDestroy(
     _env: JNIEnv,
     _class: JClass,
     ptr: jlong,
@@ -74,7 +74,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeLoadFilterList<
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeLoadFilterList<
     'local,
 >(
     mut env: JNIEnv<'local>,
@@ -101,7 +101,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeLoadResources<
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeLoadResources<
     'local,
 >(
     mut env: JNIEnv<'local>,
@@ -129,7 +129,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeCheckNetworkRequest<
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeCheckNetworkRequest<
     'local,
 >(
     mut env: JNIEnv<'local>,
@@ -172,7 +172,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeGetCosmeticResources<
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeGetCosmeticResources<
     'local,
 >(
     mut env: JNIEnv<'local>,
@@ -208,7 +208,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeHiddenClassIdSelectors<
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeHiddenClassIdSelectors<
     'local,
 >(
     mut env: JNIEnv<'local>,
@@ -248,7 +248,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeSerialize<
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeSerialize<
     'local,
 >(
     env: JNIEnv<'local>,
@@ -271,7 +271,7 @@ pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlock
 }
 
 #[no_mangle]
-pub extern "system" fn Java_com_webvideocaster_core_adblock_engine_NativeAdBlockEngine_nativeDeserialize<
+pub extern "system" fn Java_com_zapvideostreamer_core_adblock_engine_NativeAdBlockEngine_nativeDeserialize<
     'local,
 >(
     mut env: JNIEnv<'local>,

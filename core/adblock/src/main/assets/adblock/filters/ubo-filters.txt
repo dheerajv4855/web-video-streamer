@@ -1,4 +1,4 @@
-! Title: Web Video Caster bundled uBlock Origin filter subset
+! Title: ZapVideoStreamer bundled uBlock Origin filter subset
 ! Bootstrap uBO-style network and cosmetic rules. The filter list manager
 ! replaces this with the full list from uAssets on update.
 ||googlesyndication.com^$script,third-party

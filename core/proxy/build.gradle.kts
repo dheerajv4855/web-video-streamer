@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.webvideocaster.core.proxy"
+    namespace = "com.zapvideostreamer.core.proxy"
     compileSdk = libs.versions.compileSdk.get().toInt()
     compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 

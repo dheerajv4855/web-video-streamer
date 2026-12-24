@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.webvideocaster.core.sniff"
+    namespace = "com.zapvideostreamer.core.sniff"
     compileSdk = libs.versions.compileSdk.get().toInt()
     compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
